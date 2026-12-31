@@ -1,0 +1,23 @@
+{
+ "name": "Mi viaje",
+ "short_name": "Mi viaje",
+ "id": "./",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "lang": "es",
+ "background_color": "#064e48",
+ "theme_color": "#0f766e",
+ "icons": [
+  {
+   "src": "icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
